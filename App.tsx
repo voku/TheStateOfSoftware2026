@@ -3,7 +3,8 @@ import { BuildMode } from './types';
 import { LAYERS } from './constants';
 import InfoPanel from './components/InfoPanel';
 import BuildingVisualizer from './components/BuildingVisualizer';
-import { Settings2, X, Github } from 'lucide-react';
+import { Settings2, X } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 
 const App: React.FC = () => {
   const [mode, setMode] = useState<BuildMode>(BuildMode.WILD_WEST);
